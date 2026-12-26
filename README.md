@@ -13,7 +13,7 @@ There's no account and no server: your habits and answers stay on your own devic
 | --- | --- |
 | Windows | [Download](https://github.com/OkabiDor/Ritual-Public-Version/releases/tag/desktop) · [how to install](#install-on-a-windows-pc) |
 | Android 6.0 or newer | [Download](https://github.com/OkabiDor/Ritual-Public-Version/releases/tag/android) · [how to install](#install-on-an-android-phone) |
-| iPhone | Not available yet. Support is planned for the future. |
+| iPhone with iOS 17 or newer (new, needs a Windows PC to install) | [Download](https://github.com/OkabiDor/Ritual-Public-Version/releases/tag/iphone) · [how to install](#install-on-an-iphone) |
 
 ## What it does
 
@@ -55,6 +55,64 @@ start it with Windows or to quit.
 If check-ins arrive late, set Ritual's battery usage to **Unrestricted** in Android's app settings.
 Some phones stop background apps to save battery.
 
+## Install on an iPhone
+
+Ritual isn't in the App Store. You install it from a Windows PC with [AltServer](https://altstore.io), a
+free tool that signs the app with your own Apple ID: iPhones only open signed apps, so tapping the
+downloaded file isn't enough. You need an iPhone with iOS 17 or later, its cable, and an Apple ID (a free one works).
+
+Good to know first:
+
+- **With a free Apple ID, the app stops opening after 7 days unless it's refreshed.** AltStore does that
+  over Wi-Fi while AltServer runs on your PC. Refreshing keeps your rituals.
+- A free Apple ID allows 3 apps installed this way at a time, and AltStore is one of them.
+- Ritual doesn't update itself on an iPhone (see *Update* below).
+- It's new on iPhones and has been tested only in a simulator so far.
+
+### 1. Set up AltServer (once)
+
+On the PC:
+
+1. Install [iTunes from the Microsoft Store](https://apps.microsoft.com/detail/9pb2mz1zmb1s). AltServer
+   uses it to talk to the iPhone.
+2. Download [AltServer](https://cdn.altstore.io/file/altstore/altinstaller.zip), extract the zip and run `Setup.exe`.
+3. Search for **AltServer** in the Start menu, right-click it and choose **Run as administrator**. If
+   Windows asks about network access, allow **private networks**. AltServer has no window, only an icon
+   near the clock, possibly behind the **^** arrow.
+4. Connect the iPhone with the cable, unlock it, and tap **Trust** if it asks.
+5. Open iTunes and sign in with your Apple ID. On your iPhone's page, turn on **Sync with this iPhone over
+   Wi-Fi** and click **Apply**.
+6. Click the AltServer icon, then **Install AltStore**, and pick your iPhone. Enter your Apple ID and
+   password; AltStore says they're sent only to Apple.
+7. Wait for the notification that AltStore was installed. If it isn't on the Home Screen, restart the iPhone.
+
+On the iPhone:
+
+8. In **Settings → General → VPN & Device Management**, tap your Apple ID, then **Trust**.
+9. In **Settings → Privacy & Security → Developer Mode**, turn it on. The iPhone restarts and asks you to confirm.
+
+### 2. Install Ritual
+
+Keep AltServer running, with the PC and the iPhone on the same Wi-Fi or connected by the cable.
+
+1. On the iPhone, open the
+   [iPhone release](https://github.com/OkabiDor/Ritual-Public-Version/releases/tag/iphone) in Safari. Under
+   **Assets**, download the `Ritual-….ipa` file.
+2. Open AltStore, go to **My Apps**, tap **+** and choose the file. If AltStore asks for your Apple ID,
+   use the same one as before.
+3. Open Ritual and allow notifications, so check-ins can reach you.
+4. To add the widget, long-press the Home Screen, open the list of widgets, and choose **Ritual**.
+
+### 3. Keep it running
+
+- **Refresh:** leave AltServer running on the PC, and AltStore tries to refresh Ritual in the background.
+  To do it yourself, open **My Apps** in AltStore and tap **Refresh All**.
+- **Update:** download the newer `.ipa` and install it in AltStore the same way, over the old one. Don't
+  delete Ritual first: that deletes your rituals.
+
+If something goes wrong, see AltStore's [Windows guide](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows)
+and [troubleshooting guide](https://faq.altstore.io/altstore-classic/troubleshooting-guide).
+
 ## Sync your phone and PC (optional)
 
 With both on the same Wi-Fi, open the page with **+** in each app and find **Sync**. On the PC, click
@@ -63,9 +121,11 @@ network access, allow it on private networks.
 
 ## Updates
 
-Install Ritual once and it then keeps itself up to date from this repository. Your habits and
+On Windows and Android, install Ritual once and it then keeps itself up to date from this repository. Your habits and
 answers are kept. Now and then, a change to the Android app itself needs a new APK: install it over
 the old one, without uninstalling, to keep your data.
+
+On an iPhone, you install updates yourself: see [Keep it running](#3-keep-it-running).
 
 ## Privacy
 
