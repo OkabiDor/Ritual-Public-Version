@@ -13,7 +13,7 @@ There's no account and no server: your habits and answers stay on your own devic
 | --- | --- |
 | Windows | [Download](https://github.com/OkabiDor/Ritual-Public-Version/releases/tag/desktop) · [how to install](#install-on-a-windows-pc) |
 | Android 6.0 or newer | [Download](https://github.com/OkabiDor/Ritual-Public-Version/releases/tag/android) · [how to install](#install-on-an-android-phone) |
-| iPhone with iOS 17 or newer (new, needs a Windows PC to install) | [Download](https://github.com/OkabiDor/Ritual-Public-Version/releases/tag/iphone) · [how to install](#install-on-an-iphone) |
+| iPhone (new, as a web app) | [Open](https://okabidor.github.io/Ritual-Public-Version/) · [how to install](#install-on-an-iphone) |
 
 ## What it does
 
@@ -26,7 +26,7 @@ There's no account and no server: your habits and answers stay on your own devic
 - **A home-screen widget** on Android, with today's habits and the week so far.
 - **Runs in the background on Windows.** It stays in the system tray after you close the window, so
   check-ins still arrive.
-- **Sync between your phone and PC** over your own Wi-Fi, encrypted. It's off until you pair them.
+- **Sync between your Android phone and PC** over your own Wi-Fi, encrypted. It's off until you pair them.
 - **Backup, restore and CSV export** of your habits and answers.
 
 ## Install on a Windows PC
@@ -57,65 +57,21 @@ Some phones stop background apps to save battery.
 
 ## Install on an iPhone
 
-Ritual isn't in the App Store. You install it from a Windows PC with [AltServer](https://altstore.io), a
-free tool that signs the app with your own Apple ID: iPhones only open signed apps, so tapping the
-downloaded file isn't enough. You need an iPhone with iOS 17 or later, its cable, and an Apple ID (a free one works).
+Ritual on an iPhone is a web app: you add it to your Home Screen from Safari, with no App Store or PC.
 
-Good to know first:
+1. On the iPhone, open **<https://okabidor.github.io/Ritual-Public-Version/>** in Safari.
+2. Tap **Share** (it may be under **⋯**), then **Add to Home Screen**, then **Add**.
+3. Open Ritual from its new icon and add your rituals there, not in Safari: the two keep separate data.
 
-- **With a free Apple ID, the app stops opening after 7 days unless it's refreshed.** AltStore does that
-  over Wi-Fi while AltServer runs on your PC. Refreshing keeps your rituals.
-- With a paid [Apple Developer](https://developer.apple.com/programs/) membership on that Apple ID, it lasts a year
-  instead of 7 days. You don't need one to use Ritual.
-- A free Apple ID allows 3 apps installed this way at a time, and AltStore is one of them.
-- Ritual doesn't update itself on an iPhone (see *Update* below).
-- It's new on iPhones and has been tested only in a simulator so far.
+After that it works without internet, and updates itself: a new version appears after you close and reopen it.
 
-### 1. Set up AltServer (once)
+Good to know:
 
-On the PC:
+- **It can't send notifications.** Your check-ins wait in the app until you open it.
+- There's no widget, and no sync with the PC.
+- Deleting Ritual from the Home Screen can delete your rituals, so back them up in the app now and then.
 
-1. Install [iTunes from the Microsoft Store](https://apps.microsoft.com/detail/9pb2mz1zmb1s). AltServer
-   uses it to talk to the iPhone.
-2. Download [AltServer](https://cdn.altstore.io/file/altstore/altinstaller.zip), extract the zip and run `Setup.exe`.
-3. Search for **AltServer** in the Start menu, right-click it and choose **Run as administrator**. If
-   Windows asks about network access, allow **private networks**. AltServer has no window, only an icon
-   near the clock, possibly behind the **^** arrow.
-4. Connect the iPhone with the cable, unlock it, and tap **Trust** if it asks.
-5. Open iTunes and sign in with your Apple ID. On your iPhone's page, turn on **Sync with this iPhone over
-   Wi-Fi** and click **Apply**.
-6. Click the AltServer icon, then **Install AltStore**, and pick your iPhone. Enter your Apple ID and
-   password; AltStore says they're sent only to Apple.
-7. Wait for the notification that AltStore was installed. If it isn't on the Home Screen, restart the iPhone.
-
-On the iPhone:
-
-8. In **Settings → General → VPN & Device Management**, tap your Apple ID, then **Trust**.
-9. In **Settings → Privacy & Security → Developer Mode**, turn it on. The iPhone restarts and asks you to confirm.
-
-### 2. Install Ritual
-
-Keep AltServer running, with the PC and the iPhone on the same Wi-Fi or connected by the cable.
-
-1. On the iPhone, open the
-   [iPhone release](https://github.com/OkabiDor/Ritual-Public-Version/releases/tag/iphone) in Safari. Under
-   **Assets**, download the `Ritual-….ipa` file.
-2. Open AltStore, go to **My Apps**, tap **+** and choose the file. If AltStore asks for your Apple ID,
-   use the same one as before.
-3. Open Ritual and allow notifications, so check-ins can reach you.
-4. To add the widget, long-press the Home Screen, open the list of widgets, and choose **Ritual**.
-
-### 3. Keep it running
-
-- **Refresh:** leave AltServer running on the PC, and AltStore tries to refresh Ritual in the background.
-  To do it yourself, open **My Apps** in AltStore and tap **Refresh All**.
-- **Update:** download the newer `.ipa` and install it in AltStore the same way, over the old one. Don't
-  delete Ritual first: that deletes your rituals.
-
-If something goes wrong, see AltStore's [Windows guide](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows)
-and [troubleshooting guide](https://faq.altstore.io/altstore-classic/troubleshooting-guide).
-
-## Sync your phone and PC (optional)
+## Sync your Android phone and PC (optional)
 
 With both on the same Wi-Fi, open the page with **+** in each app and find **Sync**. On the PC, click
 **Pair a phone**, then enter the address and code it shows on your phone. If Windows asks about
@@ -127,7 +83,7 @@ On Windows and Android, install Ritual once and it then keeps itself up to date 
 answers are kept. Now and then, a change to the Android app itself needs a new APK: install it over
 the old one, without uninstalling, to keep your data.
 
-On an iPhone, you install updates yourself: see [Keep it running](#3-keep-it-running).
+On an iPhone, the web app updates itself too: close it and open it again.
 
 ## Privacy
 
