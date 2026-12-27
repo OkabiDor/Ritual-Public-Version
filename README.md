@@ -1,6 +1,6 @@
 # Ritual
 
-**A private, local-first habit tracker for Windows and Android.**
+**A private, local-first habit tracker for Windows, Android and iPhone.**
 
 You write your own check-in questions, such as *"How many pages did you read today?"* or
 *"Did you work out?"*, and pick when each one should be asked. At that time, Ritual sends a
@@ -65,6 +65,8 @@ Good to know first:
 
 - **With a free Apple ID, the app stops opening after 7 days unless it's refreshed.** AltStore does that
   over Wi-Fi while AltServer runs on your PC. Refreshing keeps your rituals.
+- With a paid [Apple Developer](https://developer.apple.com/programs/) membership on that Apple ID, it lasts a year
+  instead of 7 days. You don't need one to use Ritual.
 - A free Apple ID allows 3 apps installed this way at a time, and AltStore is one of them.
 - Ritual doesn't update itself on an iPhone (see *Update* below).
 - It's new on iPhones and has been tested only in a simulator so far.
