@@ -1,8 +1,8 @@
 // Lets the web app open without internet. web/build.cjs fills in the two constants.
 // Each version keeps all its files in its own cache and serves only those, so one version's page never
 // gets another's files. A new version is fetched while the app is open and takes over once it's closed.
-const CACHE = "ritual-web-0899bf97657c";
-const FILES = ["apple-touch-icon.png","assets/decode-zUXsfJe_.js","assets/fraunces-latin-opsz-italic-Cw5OXxUB.woff2","assets/fraunces-latin-opsz-normal-ta8Jnhes.woff2","assets/index-k6w0Agji.js","assets/jetbrains-mono-latin-wght-normal-COxB-7iQ.woff2","assets/note-BDo6Vpk6.js","assets/qr-DLQbx8OP.js","assets/routes-CT1mBxBd.js","assets/styles-D1SmkG-X.css","assets/use-fit-window-DfRpAMvo.js","favicon.ico","icon-192.png","icon-512.png","manifest.webmanifest"];
+const CACHE = "ritual-web-1274fbd21afc";
+const FILES = ["apple-touch-icon.png","assets/decode-zUXsfJe_.js","assets/fraunces-latin-opsz-italic-Cw5OXxUB.woff2","assets/fraunces-latin-opsz-normal-ta8Jnhes.woff2","assets/index-C9LF6KEQ.js","assets/jetbrains-mono-latin-wght-normal-COxB-7iQ.woff2","assets/note-CTep_qPE.js","assets/qr-DLQbx8OP.js","assets/routes-fBjWajn4.js","assets/styles-D1SmkG-X.css","assets/use-fit-window-ByrOdGa-.js","favicon.ico","icon-192.png","icon-512.png","manifest.webmanifest"];
 const PAGE = "./";
 
 self.addEventListener("install", (e) => {
