@@ -1,9 +1,9 @@
 // Lets the web app open without internet. web/build.cjs fills in the constants.
 // Each version keeps all its files in its own cache and serves only those, so one version's page never
 // gets another's files. A new version is fetched while the app is open and takes over once it's closed.
-const CACHE = "ritual-web-94f044c7dd89";
-const FILES = ["apple-touch-icon.png","assets/decode-zUXsfJe_.js","assets/fraunces-latin-opsz-italic-Cw5OXxUB.woff2","assets/fraunces-latin-opsz-normal-ta8Jnhes.woff2","assets/index-hPzNUmIE.js","assets/jetbrains-mono-latin-wght-normal-COxB-7iQ.woff2","assets/note-Bmt0z7Lj.js","assets/qr-DLQbx8OP.js","assets/routes-BCcWhm4i.js","assets/styles-W0cvEYKz.css","assets/use-fit-window-qj--v17b.js","favicon.ico","icon-192.png","icon-512.png","manifest.webmanifest"];
-const PAGE_SHA256 = "09cd50fcfe5a444fbd86517d02c2155bb439ddfdfa4e0d31622f247ff9354c24";
+const CACHE = "ritual-web-fddcd2cf4cd5";
+const FILES = ["apple-touch-icon.png","assets/decode-zUXsfJe_.js","assets/fraunces-latin-opsz-italic-Cw5OXxUB.woff2","assets/fraunces-latin-opsz-normal-ta8Jnhes.woff2","assets/index-CMEPEPqd.js","assets/jetbrains-mono-latin-wght-normal-COxB-7iQ.woff2","assets/note-Cb0VD2wT.js","assets/qr-DLQbx8OP.js","assets/routes-Bj29NyPT.js","assets/styles-W0cvEYKz.css","assets/use-fit-window-C06h-Voq.js","favicon.ico","icon-192.png","icon-512.png","manifest.webmanifest"];
+const PAGE_SHA256 = "07d4c9c0b2db9f1995874ae53ee96f4cbb1b3f04e7668f7c1be46ab7a902be62";
 const PAGE = "./";
 
 self.addEventListener("install", (e) => {
