@@ -1,9 +1,9 @@
 // Lets the web app open without internet. web/build.cjs fills in the constants.
 // Each version keeps all its files in its own cache and serves only those, so one version's page never
 // gets another's files. A new version is fetched while the app is open and takes over once it's closed.
-const CACHE = "ritual-web-fddcd2cf4cd5";
+const CACHE = "ritual-web-5d8b0c6ebc96";
 const FILES = ["apple-touch-icon.png","assets/decode-zUXsfJe_.js","assets/fraunces-latin-opsz-italic-Cw5OXxUB.woff2","assets/fraunces-latin-opsz-normal-ta8Jnhes.woff2","assets/index-CMEPEPqd.js","assets/jetbrains-mono-latin-wght-normal-COxB-7iQ.woff2","assets/note-Cb0VD2wT.js","assets/qr-DLQbx8OP.js","assets/routes-Bj29NyPT.js","assets/styles-W0cvEYKz.css","assets/use-fit-window-C06h-Voq.js","favicon.ico","icon-192.png","icon-512.png","manifest.webmanifest"];
-const PAGE_SHA256 = "07d4c9c0b2db9f1995874ae53ee96f4cbb1b3f04e7668f7c1be46ab7a902be62";
+const PAGE_SHA256 = "c7f53cc0203726ac97f64f34e2480040f83212bb646b100d82cf9deff4f0513d";
 const PAGE = "./";
 
 self.addEventListener("install", (e) => {
